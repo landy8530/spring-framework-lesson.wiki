@@ -17,12 +17,12 @@ Welcome to the spring-framework-lesson wiki!
 
 ## Spring-framework-4.x
 
-[Spring-framework-4.x](spring-framework-4.x/README.md) 
+[Spring-framework-4.x](https://github.com/landy8530/spring-framework-lesson/wiki/Spring-Framework-4.x) 
 
 ## Spring-framework-5.x
 
-[Spring-framework-5.x](spring-framework-5.x/README.md) 
+[Spring-framework-5.x](https://github.com/landy8530/spring-framework-lesson/wiki/Spring-Framework-5.x) 
 
 ## Spring-framework-common
 
-[Spring Aware接口应用](spring-aware.md) 
+[Spring Aware接口应用](https://github.com/landy8530/spring-framework-lesson/wiki/spring-aware.md) 
