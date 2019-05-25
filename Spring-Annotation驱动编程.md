@@ -1,5 +1,3 @@
-# Spring Annotation驱动编程
-
 ## 1. Annotation装配
 
 ### 替代XML装配
