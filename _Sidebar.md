@@ -18,5 +18,5 @@
   * [7. Spring5新特性之Web Flux](https://github.com/landy8530/spring-framework-lesson/wiki/Spring5%E6%96%B0%E7%89%B9%E6%80%A7%E4%B9%8BWeb-Flux) 
   * [8. Spring Web自动装配（Annotation）](https://github.com/landy8530/spring-framework-lesson/wiki/Spring-Web%E8%87%AA%E5%8A%A8%E8%A3%85%E9%85%8D) 
 
-* Spring-framework-common
+* [Spring-framework-common](https://github.com/landy8530/spring-framework-lesson/wiki/Spring-framework-common)
   * [1. Spring Aware接口应用](https://github.com/landy8530/spring-framework-lesson/wiki/Spring-Aware%E6%8E%A5%E5%8F%A3%E5%BA%94%E7%94%A8) 
